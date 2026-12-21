@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.siling",
+  "appName": "四灵对阵",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
