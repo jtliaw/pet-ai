@@ -1,32 +1,96 @@
-# 四灵对阵 · Four Spirits Showdown
+<p align="center">
+<img width="259" height="259" alt="icon-maskable-259" src="https://github.com/user-attachments/assets/a630f2f0-1ced-4ba3-8c64-47c919bab08d" />
 
-四只会走会跳会说话的小动物，分别代表四个 AI，同时帮你核对考卷或某段说法，按“几只一致”显示结果。支持中文和 English（菜单 ⋮ 里切换）。
 
-Four cute animals stand for four AIs. They check an exam paper or a claim at the same time and show how many agree. Chinese and English are both supported (switch in the ⋮ menu).
 
-## 一、放到 GitHub / Put it on GitHub
-1. 在 GitHub 新建一个仓库（Repository）。
-2. 把这个文件夹里的所有文件（包含 `.github` 和 `android-res` 文件夹）上传到仓库。
-3. **不要把 API key 写进任何文件。** key 在软件里的菜单（⋮ → 设置）填写，只保存在你自己的手机里。
-   Never put API keys in any file. Enter them in the app menu; they stay on your own phone.
 
-## 二、网页版（最快，可以安装到手机桌面）/ Web app
-1. 仓库 Settings → Pages → Source 选 “Deploy from a branch”，分支选 `main`，文件夹选 `/ (root)`，保存。
-2. 等一两分钟，用**手机 Chrome** 打开它给你的网址（不要在其他软件内置的窗口里打开，朗读和麦克风会不能用）。
-3. Chrome 右上角 ⋮ → “安装应用”或“添加到主屏幕”。
+</p>
+防毒网站没有病毒,自己可以到这一个网址看一看：https://www.virustotal.com/gui/home/upload
 
-## 三、安卓 APK（GitHub 自动打包）/ Android APK
-1. 仓库顶部点 Actions → 左边选 “Build Android APK” → Run workflow。
-2. 等十几分钟，完成后点进这次运行，最下面 Artifacts 里下载 `siling-duizhen-apk`，解压得到 `app-debug.apk`。
-3. 发到手机安装（需要允许“安装未知来源应用”）。
 
-打包失败时，把 Actions 里红色那一步的日志发给协助你的人，通常是软件版本问题，改一两行就能解决。
+# 四灵对阵 🐱🐶🤖🐼
 
-## 四、免费 API key / Free API keys
-- 小猫 Kitty = Google Gemini（也负责读照片 / also reads photos）
-- 小狗 Puppy = Groq
-- 小机器人 Robot = Mistral
-- 熊猫 Panda = OpenRouter（选带 :free 的模型 / pick a :free model）
+**问一次，四个 AI 一起帮你核对，防止 AI 一本正经地胡说八道。**
 
-各家的免费额度和模型名称会变，请到官网确认。没填 key 时软件是演示模式，用的是假数据。
-Free quotas and model names change; check each provider. Without keys the app runs in demo mode with fake data.
+四只会走、会跳、会叫的小动物，各代表一个 AI。平时找一只聊天，遇到考题或拿不准的说法，就让四只一起核对。支持中文和 English。
+
+---
+
+## 一、只要一个 OpenRouter key，就能用四只
+
+不用注册四家。申请一个 OpenRouter key，四只动物会自动分配不同的免费模型。
+
+### 申请步骤
+
+1. 打开 <https://openrouter.ai>，注册或登录。
+2. 进入 **Keys** 页面，建立一个新的 key。
+3. 复制 key（通常只完整显示一次，请马上复制）。
+4. 打开 App，点左上角 **⋮** →“⚙️ 设置 AI”。
+5. 把 key 贴到最上面的框，点“测试连接”。四只都显示 ✅ 就可以用了。
+
+### 有其他 AI 的 API 也可以填
+
+在“单独设置”里，任何一只动物都可以填自己的 key：Gemini、Groq、Mistral、OpenRouter、DeepSeek、OpenAI，或其他兼容 OpenAI 格式的接口。
+
+例如小猫填 Gemini，其余三只仍然用 OpenRouter。
+
+### 要注意
+
+- 免费模型有次数限制，名单也会变动，请以官网说明为准。
+- 免费模型有时很慢或很忙，软件会自动换下一个。
+- 模型繁忙时，几只动物可能换到同一个备用通道，这时“意见一致”的参考价值会降低。
+- key 保存在你的手机里，使用时只发给对应的 AI 服务商。**不要把 key 写进代码或上传到 GitHub。**
+
+---
+
+## 二、简单好用：核对答案对不对
+
+AI 有时会说得很肯定，内容却是错的。只问一个 AI 很难发现，让四个 AI 分别作答，有分歧的地方就值得你再查。
+
+### 平时聊天
+
+选一只动物，打字或说话，按“问”。同一话题里它记得前面的对话。
+
+### 四只核对
+
+1. 输入题目或要查证的说法（多道题每题一行），或点 📷 拍考卷、从相册选照片。
+2. 点“✅ 核对”。
+3. 查看几只一致、哪里有分歧。点某一题可以看每只的答案和理由。
+
+核对结果也会留在每只动物的页面里，方便继续追问。
+
+### 话题管理
+
+- **＋**：开始新话题。
+- **☰**：从左边滑出话题列表，直接点选。
+
+> ⚠️ **四个 AI 一致也不代表一定正确。** 它们可能犯同样的错，也不一定知道最新消息，更看不到你没有贴进来的视频或网页。考试、医疗、金钱等重要事情，请对照课本、官方资料或请教专业人士。
+
+---
+
+## 三、语音：回答可以随时重播
+
+- 默认不自动念出回答，小动物只叫两声。
+- 每个回答下面都有自己的 **🔊**，想听哪一题就点哪一题，可以反复播放，点 **⏹** 停止。
+- 回答的文字保存在手机里，**重播不需要重新向 AI 提问**。网络不好或断线，之前的回答仍然可以重新播读。
+- 正在等下一个答案时，也可以播放之前的回答。
+- 朗读用的是手机自带语音。如果手机选的是在线语音，断网时可能无法播放，请在手机的“文字转语音”设置里下载离线语音。
+- 声音和音调可以在“设置 AI”最下面调整。
+
+### 用说话来提问
+
+点 🎤 开始，点 🔴 结束，看过文字再按“问”。
+
+- 填了 **Groq** 或 **Gemini** key：先录音，再转成文字（需要网络，一次最长 2 分钟）。
+- 没填：使用手机系统的语音识别。
+- 也可以直接用键盘上的语音输入。
+
+---
+
+## 安装（安卓）
+
+1. 打开本仓库的 **Actions** →“Build Android APK”。上传代码到 `main` 会自动打包，也可以点 **Run workflow**。
+2. 等它变成绿色勾，在页面底部 **Artifacts** 下载 `pet-ai-apk`。
+3. 解压得到 `app-debug.apk`，传到手机安装（需允许安装未知来源应用）。
+
+如果新版装不上，需要先卸载旧版。**卸载会清除已填的 key 和聊天记录。**
